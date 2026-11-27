@@ -1,0 +1,6 @@
+{
+  "name": "NEOVARA — Smart City Digital Twin",
+  "description": "Next-generation urban intelligence platform for exploring, monitoring, and simulating tomorrow's cities in interactive 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
